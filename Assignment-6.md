@@ -1,4 +1,4 @@
-Smart watch Application
+### ****Smart watch Application****
 
 
 Home page of the watch
