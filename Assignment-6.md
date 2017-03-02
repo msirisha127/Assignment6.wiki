@@ -22,7 +22,7 @@ Google maps in watch
 ![](https://github.com/msirisha127/Assignment6/blob/master/Documentation/maps.PNG)
 
 
-Google Cardboard Application
+**# Google Cardboard Application**
 
 The following are the screenshot images of the video played in phone using the cardboard application
 
